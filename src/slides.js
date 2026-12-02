@@ -122,4 +122,13 @@ const baseSlides = [
 ];
 
 // Slides novos vêm logo após a capa.
-export const slides = [baseSlides[0], ...fimSlides, ...baseSlides.slice(1)];
+// Custo mensal fica como penúltimo slide, antes de "Perguntas?".
+const custoSlide = fimSlides[fimSlides.length - 1];
+const fimSemCusto = fimSlides.slice(0, -1);
+export const slides = [
+  baseSlides[0],
+  ...fimSemCusto,
+  ...baseSlides.slice(1, -1),
+  custoSlide,
+  baseSlides[baseSlides.length - 1],
+];
