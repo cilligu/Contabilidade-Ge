@@ -36,6 +36,38 @@ export const fimSlides = [
   },
   {
     layout: 'bullets',
+    title: 'Escala 5x2: como funciona',
+    intro: 'Cinco dias de trabalho e dois dias de descanso por semana.',
+    items: [
+      'Com jornada de 42 horas, são cerca de 8h24 por dia em cinco dias.',
+      'Os dois dias de descanso passam a ser obrigatórios a partir de 16/12/2026.',
+      'A partir de 16/12/2027, a jornada cai para 40 horas: cerca de 8 horas por dia em cinco dias.',
+      'No hotel, a 5x2 exige revezamento para cobrir a recepção 24 horas e a governança.',
+    ],
+    note: 'Os dias exatos de folga dependem da escala de cada setor e de eventual convenção coletiva.',
+  },
+  {
+    layout: 'columns',
+    title: '6x1 x 5x2: o que muda',
+    columns: [
+      {
+        heading: 'Escala 6x1 (antes)',
+        items: [
+          'Seis dias seguidos de trabalho e um de folga.',
+          'Jornada de até 44 horas semanais.',
+        ],
+      },
+      {
+        heading: 'Escala 5x2 (agora)',
+        items: [
+          'Cinco dias de trabalho e dois de folga.',
+          'Jornada de 42 horas semanais, e 40 horas a partir de 16/12/2027.',
+        ],
+      },
+    ],
+  },
+  {
+    layout: 'bullets',
     title: 'O que a empresa precisa fazer',
     items: [
       'Revisar escalas e contratos e registrar as mudanças no eSocial até 15/01/2027.',
