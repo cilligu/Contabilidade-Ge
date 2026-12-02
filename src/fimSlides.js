@@ -47,39 +47,17 @@ export const fimSlides = [
   },
   {
     layout: 'table',
-    title: 'Simulação: salário de R$ 1.750 na escala 12x36',
-    intro: 'Premissas: 15 plantões de 12 horas por mês (180 h), mesmo salário e mesmos encargos nas duas escalas.',
+    title: 'Custo mensal: funcionário de R$ 1.750',
     rows: [
       ['Salário mensal', 'R$ 1.750,00'],
-      ['Horas trabalhadas por mês', '180 h'],
-      ['Valor da hora normal', 'R$ 9,72'],
-      ['Hora extra (50% + reflexo do DSR)', 'R$ 17,01'],
-      ['10 horas extras no mês', 'R$ 170,14'],
+      ['13º salário (provisão)', 'R$ 145,83'],
+      ['Férias + 1/3 (provisão)', 'R$ 194,44'],
+      ['FGTS (8%)', 'R$ 167,22'],
+      ['Uniforme', 'R$ 70,00'],
+      ['Vale-transporte (parte da empresa)', 'R$ 115,00'],
+      ['Alimentação', 'R$ 500,00'],
+      ['Total mensal', 'R$ 2.942,49'],
     ],
-  },
-  {
-    layout: 'table',
-    title: 'Simulação: salário de R$ 1.750 na escala 5x2',
-    intro: 'Premissas: 42 horas semanais (cerca de 182 h por mês), mesmo salário e mesmos encargos.',
-    rows: [
-      ['Salário mensal', 'R$ 1.750,00'],
-      ['Horas trabalhadas por mês', '182 h'],
-      ['Valor da hora normal', 'R$ 9,62'],
-      ['Hora extra (50% + reflexo do DSR)', 'R$ 14,58'],
-      ['10 horas extras no mês', 'R$ 145,83'],
-    ],
-  },
-  {
-    layout: 'bullets',
-    title: 'Comparativo: 12x36 x 5x2',
-    intro:
-      'Com o mesmo salário e horas parecidas, o custo mensal fica praticamente igual. A diferença aparece em horas extras, feriados e adicionais.',
-    items: [
-      'Salário e encargos iguais: o custo base é o mesmo nas duas escalas.',
-      'Hora normal: R$ 9,72 (12x36) x R$ 9,62 (5x2 em 42 h). A diferença é pequena.',
-      'Hora extra: a 5x2 fica mais barata por hora, porque o divisor é maior. A 12x36 fica mais cara.',
-      'A 5x2 só fica mais cara se exigir mais horas do que o contratado, com adicionais e reflexos.',
-    ],
-    note: 'Simulação ilustrativa, sem adicional noturno, feriados ou benefícios. Não é cálculo trabalhista oficial.',
+    note: 'Simples Nacional: INSS patronal, RAT e Sistema S ficam no DAS. VT e alimentação são premissas.',
   },
 ];
