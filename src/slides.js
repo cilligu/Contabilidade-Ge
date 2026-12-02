@@ -12,17 +12,6 @@ const baseSlides = [
   },
   {
     layout: 'bullets',
-    title: 'O que é a escala 6x1',
-    intro:
-      'Na escala 6x1, o trabalhador cumpre seis dias de trabalho seguidos e tem um dia de folga na semana.',
-    items: [
-      'Exemplo comum: segunda a sábado em atividade e domingo de folga.',
-      'Muito presente em comércio, saúde, segurança, limpeza e serviços que funcionam todos os dias.',
-      'O termo descreve o padrão semanal, não uma regra fixa de dias da semana.',
-    ],
-  },
-  {
-    layout: 'bullets',
     title: 'Base legal hoje',
     items: [
       'Constituição, art. 7º, XIII: duração do trabalho de até 8 horas diárias e 44 horas semanais, com possibilidade de compensação.',
