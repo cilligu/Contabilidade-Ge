@@ -65,12 +65,12 @@ const baseSlides = [
   },
   {
     layout: 'bullets',
-    title: 'Impactos práticos para o escritório',
+    title: 'Impactos práticos para o hotel',
     items: [
-      'Folha de pagamento: horas extras habituais refletem no DSR (Súmula 172 do TST), o que precisa entrar no cálculo.',
-      'Controle de ponto e banco de horas: acompanhar limites diários e semanais e as compensações.',
-      'Planejamento de escalas: feriados, férias e folgas precisam caber na cobertura da equipe.',
-      'Simulação de custos: comparar cenários antes de qualquer mudança de jornada.',
+      'Folha de pagamento: horas extras habituais, como plantões noturnos da recepção ou reforço na governança em alta temporada, refletem no DSR (Súmula 172 do TST).',
+      'Controle de ponto e banco de horas: acompanhar os limites diários e semanais de cada setor, principalmente recepção e governança, que funcionam todos os dias.',
+      'Planejamento de escalas: garantir recepção 24 horas, café da manhã, limpeza dos quartos e manutenção em feriados, férias e temporada alta.',
+      'Simulação de custos: comparar os cenários de jornada por setor antes de qualquer mudança.',
     ],
   },
   {
