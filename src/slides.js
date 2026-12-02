@@ -63,25 +63,6 @@ const baseSlides = [
     ],
   },
   {
-    layout: 'cards',
-    title: 'Cenários possíveis',
-    intro: 'Ilustrações para discussão, não previsões.',
-    cards: [
-      {
-        heading: 'Manter a 6x1',
-        text: 'Regras atuais continuam. Ajustes ficam nas convenções e nos acordos coletivos.',
-      },
-      {
-        heading: 'Fim da 6x1',
-        text: 'Mesma jornada semanal distribuída em outro padrão, como 5x2. Exige revisão de escalas.',
-      },
-      {
-        heading: 'Redução de jornada',
-        text: 'Menos horas por semana, com impacto direto em custos, produção e atendimento.',
-      },
-    ],
-  },
-  {
     layout: 'bullets',
     title: 'Próximos passos',
     items: [
