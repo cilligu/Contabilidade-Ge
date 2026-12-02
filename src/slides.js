@@ -22,38 +22,6 @@ const baseSlides = [
   },
   {
     layout: 'bullets',
-    title: 'Por que o tema está em debate',
-    intro:
-      'Há propostas no Congresso Nacional para acabar com a escala 6x1 e/ou reduzir a jornada semanal. A tramitação muda com frequência.',
-    items: [
-      'O debate envolve saúde do trabalhador, vida pessoal e produtividade.',
-      'Também envolve custos para empresas, competitividade e impacto em setores que operam todos os dias.',
-    ],
-  },
-  {
-    layout: 'columns',
-    title: 'Argumentos do debate',
-    columns: [
-      {
-        heading: 'A favor do fim da 6x1',
-        items: [
-          'Mais descanso e menos desgaste físico e mental.',
-          'Mais tempo para família, estudo e cuidados pessoais.',
-          'Possível redução de afastamentos e adoecimento.',
-        ],
-      },
-      {
-        heading: 'Preocupações apontadas',
-        items: [
-          'Aumento de custos com contratação ou horas extras.',
-          'Dificuldade para pequenas empresas e serviços contínuos.',
-          'Necessidade de ajustar escalas, turnos e atendimento.',
-        ],
-      },
-    ],
-  },
-  {
-    layout: 'bullets',
     title: 'Impactos práticos para o hotel',
     items: [
       'Folha de pagamento: horas extras habituais, como plantões noturnos da recepção ou reforço na governança em alta temporada, refletem no DSR (Súmula 172 do TST).',
